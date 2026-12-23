@@ -1,0 +1,30 @@
+{
+  "basis": "consolidated",
+  "unit": "crores",
+  "columns": [
+    {"kind":"quarter","end_date":"2025-06-30"},
+    {"kind":"quarter","end_date":"2025-03-31"},
+    {"kind":"quarter","end_date":"2024-06-30"}
+  ],
+  "exceptional_effect":"absent",
+  "revenue":["120","100","96"],
+  "other_income":["1.5","1","0.9"],
+  "total_income":["121.5","101","96.9"],
+  "materials":["43","35","34"],
+  "purchases":["7","5","6"],
+  "inventory":["(2)","1","1"],
+  "employees":["18","14","12"],
+  "fx":["-","(1)","-"],
+  "finance":["1.5","1.5","1.7"],
+  "depreciation":["4","3.5","3.2"],
+  "other_expenses":["14","13","11"],
+  "own_use":[],
+  "expenses":["85.5","72","68.9"],
+  "associates":[],
+  "joint_ventures":[],
+  "exceptional":[],
+  "pbt":["36","29","28"],
+  "tax":["9","7.25","7"],
+  "pat":["27","21.75","21"],
+  "_source":{"sample":true}
+}

@@ -1,0 +1,27 @@
+{
+  "unit": "₹ Crores",
+  "periods": ["Q1FY26", "Q4FY25", "Q1FY25"],
+  "expense_components": {
+    "Consumption of RM, components & services (2a)": {"Q1FY26": 43, "Q4FY25": 35, "Q1FY25": 34},
+    "Purchase of stock-in-trade (2b)": {"Q1FY26": 7, "Q4FY25": 5, "Q1FY25": 6},
+    "Changes in inventories (2c)": {"Q1FY26": -2, "Q4FY25": 1, "Q1FY25": 1},
+    "Employee benefits (2d)": {"Q1FY26": 18, "Q4FY25": 14, "Q1FY25": 12},
+    "Foreign-exchange loss / (gain) (2g)": {"Q1FY26": 0, "Q4FY25": -1, "Q1FY25": 0},
+    "Other expenses (2h)": {"Q1FY26": 14, "Q4FY25": 13, "Q1FY25": 11},
+    "Subtotal – As Reported “Total expenses”": {"Q1FY26": 80, "Q4FY25": 67, "Q1FY25": 64}
+  },
+  "metrics": {
+    "Revenue": {"Q1FY26": 120, "Q4FY25": 100, "Q1FY25": 96},
+    "Total Expense": {"Q1FY26": 80, "Q4FY25": 67, "Q1FY25": 64},
+    "Operating Profit": {"Q1FY26": 40, "Q4FY25": 33, "Q1FY25": 32},
+    "Operating Margin %": {"Q1FY26": 33.33, "Q4FY25": 33, "Q1FY25": 33.33},
+    "Other Income": {"Q1FY26": 1.5, "Q4FY25": 1, "Q1FY25": 0.9},
+    "Depreciation/Amort.": {"Q1FY26": 4, "Q4FY25": 3.5, "Q1FY25": 3.2},
+    "Finance Cost": {"Q1FY26": 1.5, "Q4FY25": 1.5, "Q1FY25": 1.7},
+    "PBT": {"Q1FY26": 36, "Q4FY25": 29, "Q1FY25": 28},
+    "Tax": {"Q1FY26": 9, "Q4FY25": 7.25, "Q1FY25": 7},
+    "Net Profit": {"Q1FY26": 27, "Q4FY25": 21.75, "Q1FY25": 21},
+    "Net Margin %": {"Q1FY26": 22.5, "Q4FY25": 21.75, "Q1FY25": 21.88}
+  },
+  "footnotes": ["Synthetic consolidated results for a fictional Indian manufacturer. Figures in ₹ crores, except percentages."]
+}

@@ -16,3 +16,11 @@ __pycache__/
 # Ignore system files
 .DS_Store
 Thumbs.db
+
+# Local test tools and credentials
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
