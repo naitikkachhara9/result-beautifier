@@ -1,0 +1,12 @@
+.git
+.env*
+**/secrets.toml
+.venv
+*.pyc
+**/__pycache__
+.ruff_cache
+.pytest_cache
+chroma_db
+*.pdf
+*.wav
+*.mp3
